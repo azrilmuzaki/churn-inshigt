@@ -103,7 +103,7 @@ best_model = metrics.get("_best_model", "Random Forest")
 
 st.markdown(
     f"""<div class="hero">
-      <div class="hero-chip">Customer analytics <span>·</span> Telco</div>
+    #   <div class="hero-chip">Customer analytics <span>·</span> Telco</div>
       <h1>Churn Insight</h1>
       <p>Pahami risiko pelanggan, bandingkan model, dan temukan pola churn dalam satu dashboard.</p>
     </div>""",
@@ -111,7 +111,7 @@ st.markdown(
 )
 
 tab_predict, tab_models, tab_data = st.tabs(
-    ["🔮  Prediksi pelanggan", "📊  Evaluasi model", "🗂️  Eksplorasi data"]
+    ["  Prediksi pelanggan", "  Evaluasi model", "  Eksplorasi data"]
 )
 
 with tab_predict:
@@ -174,7 +174,7 @@ with tab_predict:
         "MonthlyCharges": monthly, "TotalCharges": total,
     }])
 
-    if st.button("🔮  Hitung risiko churn", type="primary", use_container_width=True):
+    if st.button("  Hitung risiko churn", type="primary", use_container_width=True):
         probability = models[model_name].predict_proba(row)[0, 1]
         is_churn = probability >= 0.5
         st.markdown("#### Hasil prediksi")
