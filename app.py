@@ -35,7 +35,9 @@ st.markdown(
     [data-testid="stSidebar"], [data-testid="collapsedControl"] { display:none !important; }
     [data-testid="stTabs"] [role="tablist"] { gap:8px; border:0; padding:6px; background:#EAF0F2; border-radius:18px; width:max-content; max-width:100%; }
     [data-testid="stTabs"] button[role="tab"] { padding:11px 18px; color:#647785; font-weight:600; border-radius:14px; transition:all .2s ease; }
+    [data-testid="stTabs"] button[role="tab"] p { color:#647785 !important; }
     [data-testid="stTabs"] button[aria-selected="true"] { color:var(--teal); background:#fff; border-color:transparent; box-shadow:0 3px 10px #193d4b12; }
+    [data-testid="stTabs"] button[aria-selected="true"] p { color:var(--teal) !important; }
     [data-testid="stMetric"] { background:#fff; border:1px solid #E8EEF0; border-radius:22px; padding:20px 22px; box-shadow:0 8px 24px #193d4b0a; }
     [data-testid="stMetricLabel"] { color:#718096; font-weight:600; }
     [data-testid="stMetricValue"] { color:var(--ink); font-family:'Manrope',sans-serif; }
@@ -58,6 +60,17 @@ st.markdown(
     .result-label { color:#718096; font-size:.85rem; margin-bottom:4px; }
     .result-number { font:800 2.1rem 'Manrope',sans-serif; color:#172B3A; }
     .stDataFrame { border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+    @media (max-width: 768px) {
+      .block-container { padding-left:1rem !important; padding-right:1rem !important; padding-top:1rem !important; }
+      .hero { width:calc(100% + 2rem); margin-left:-1rem; margin-right:-1rem; padding:30px 24px 36px; border-radius:0 0 68px 0; }
+      .hero h1 { font-size:2.1rem !important; }
+      [data-testid="stTabs"] { width:100%; }
+      [data-testid="stTabs"] [role="tablist"] { width:100% !important; max-width:100%; display:flex; flex-wrap:nowrap; overflow-x:auto; }
+      [data-testid="stTabs"] button[role="tab"] { flex:0 0 auto !important; width:max-content !important; min-width:max-content !important; padding:10px 12px; white-space:nowrap; }
+      [data-testid="stTabs"] button[role="tab"] [data-testid="stMarkdownContainer"],
+      [data-testid="stTabs"] button[role="tab"] p { white-space:nowrap !important; color:#526875 !important; }
+      [data-testid="stTabs"] button[aria-selected="true"] p { color:#138A83 !important; }
+    }
     </style>
     """,
     unsafe_allow_html=True,
