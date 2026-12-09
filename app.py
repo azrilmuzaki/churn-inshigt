@@ -103,7 +103,6 @@ best_model = metrics.get("_best_model", "Random Forest")
 
 st.markdown(
     f"""<div class="hero">
-    #   <div class="hero-chip">Customer analytics <span>·</span> Telco</div>
       <h1>Churn Insight</h1>
       <p>Pahami risiko pelanggan, bandingkan model, dan temukan pola churn dalam satu dashboard.</p>
     </div>""",
